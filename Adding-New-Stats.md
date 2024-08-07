@@ -4,6 +4,11 @@ Stat #1: X position of joints
     - copy & edit plot_joint_y_by_average_SC so that it is plot_joint_x_by_average_SC
     - call plot_joint_x_by_average_SC in plot_results()
 - to compare between groups: must run DLC GaitA on all files again to make sure this column is added
+- edit autogaita_group.py
+    - under def avg_and_std must remove col.endswith("x")
+- feel like a wizard
+![image](https://github.com/user-attachments/assets/2bfeb5d5-ed3a-4727-9fdc-acf0187488a8)
+from: https://static.wikia.nocookie.net/disney/images/e/ee/Merlin_Sword_in_the_Stone.jpeg/revision/latest?cb=20190201105709 
 
 
 
