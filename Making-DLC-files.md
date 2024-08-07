@@ -8,34 +8,12 @@ Option B: [current workflow]
     * this makes the files in the directory that it pulls them from
 * fix formatting per AutoGaitA, 
     * Basically just add these three columns to the top & make sure it lines up well
-<!DOCTYPE html>
-
-<html>
-<head>
-	
-	
-	<title></title>
-	<meta name="generator" content="LibreOffice 7.3.7.2 (Linux)"/>
-	<style type="text/css">
-		body,div,table,thead,tbody,tfoot,tr,th,td,p { font-family:"Liberation Sans"; font-size:x-small }
-		a.comment-indicator:hover + comment { background:#ffd; position:absolute; display:block; border:1px solid black; padding:0.5em;  } 
-		a.comment-indicator { background:red; display:inline-block; border:1px solid black; width:0.5em; height:0.5em;  } 
-		comment { display:none;  } 
-	</style>
-	
-</head>
-
-<body>
 
 scorer | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking | DLC_JointTracking
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 bodyparts | Crest | Crest | Crest | Hip | Hip | Hip | Knee | Knee | Knee | Ankle | Ankle | Ankle | Metatarsal | Metatarsal | Metatarsal | ToeTip | ToeTip | ToeTip
 coords | x | y | likelihood | x | y | likelihood | x | y | likelihood | x | y | likelihood | x | y | likelihood | x | y | likelihood
 
-
-</body>
-
-</html>
 
 * save as CSV
 
