@@ -16,7 +16,7 @@ from: https://static.wikia.nocookie.net/disney/images/e/ee/Merlin_Sword_in_the_S
 
 More Generalized Version I have not actually done: 
 1) add stat column to all_steps_data via norm_y_and_add_features_to_one_step()
-- this usually does it step by step
+    - this usually does it step by step
 2) ensure it is passed to normalised_steps_data
 3) make sure it gets passed to average_data
 4) write plotting function, see plot_joint_y_by_average_SC() for example
