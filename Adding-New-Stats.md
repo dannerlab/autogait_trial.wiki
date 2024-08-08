@@ -7,7 +7,9 @@ Stat #1: X position of joints
 - edit autogaita_group.py
     - under def avg_and_std must remove col.endswith("x")
 - feel like a wizard
-![image](https://github.com/user-attachments/assets/2bfeb5d5-ed3a-4727-9fdc-acf0187488a8)
+
+<img src="https://github.com/user-attachments/assets/2bfeb5d5-ed3a-4727-9fdc-acf0187488a8" width="200" height="200">
+
 from: https://static.wikia.nocookie.net/disney/images/e/ee/Merlin_Sword_in_the_Stone.jpeg/revision/latest?cb=20190201105709 
 
 
